@@ -93,7 +93,7 @@ DEFAULTBO = 0   ; ColourPET Border colour       0 to 15 RGBI
 BYPASSFG  = 5   ; ColourPET Bypass FG     	0 to 15 RGBI			Colours when AUTOSTART is bypassed.
 BYPASSBG  = 0   ; ColourPET Bypass BG     	0 to 15 RGBI
 
--- Set output file and include the main EDITROM.ASM
+;-- Set output file and include the main EDITROM.ASM
 
 !TO "binaries/upet-edit-80-b-ext.bin",plain             ; Generic output file with no load address
 !SOURCE "editrom.asm"                                   ; Do not modify this line!
