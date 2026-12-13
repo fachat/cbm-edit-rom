@@ -11,10 +11,11 @@
 
 !IF KEYRESET=1 {
 
+SELECT=$e800
 SPEED=$e803
 LOW32K=$e802
 MEMMAP=$e801
-VCTRL=$e800
+VCTRL=$e807
 
 SPI=$e808
 SPIDATA=$e809
@@ -24,6 +25,8 @@ FLASH=$01
 RebootUPet
 		sei
 
+		lda #$ff
+		sta SELECT
 		lda #0
 		sta SPEED	; 1MHz to make sure not to overrun SPI
 		sta MEMMAP	; all RAM (writeable)
