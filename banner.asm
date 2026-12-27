@@ -158,7 +158,11 @@
 ; TIP: Set foreground and background colour to <BLUE> to hide initial banner message
 ;-----------------------------------------------
 !IF BANNER=5 {
+!IF UPET=1 {
+		!byte $5,$93,142		; <WHT><BLUE><CLS><GRAPHICS>
+} ELSE {
 		!byte $5,$1F,$93,142		; <WHT><BLUE><CLS><GRAPHICS>
+}
 		
 		;-- line 1		
 		!byte $1C,$12			;<RED><RVS>
@@ -166,7 +170,7 @@
 		!byte $92,$E9,$5		; <OFF><diag block><WHT>
 
 !IF UPET=1 {
-		!pet "  the ultra-pet prototype"
+		!pet "  the ulti-/micro-pet"
 } ELSE {
 		!pet "  the commodore colourpet"
 }
